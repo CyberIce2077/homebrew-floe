@@ -1,6 +1,6 @@
 cask "floe" do
-  version "0.2.10"
-  sha256 "3c541fdfc0f77ddddda2cbb0f8dfbc7477cff87aa3acc03f550f2b821b729541"
+  version "0.2.11"
+  sha256 "395c9336483e037e1863a2d9fa09dc57e8cea53f0852084d350d0a4af085cfca"
 
   url "https://github.com/CyberIce2077/floe/releases/download/v#{version}/Floe-#{version}.zip"
   name "Floe"
